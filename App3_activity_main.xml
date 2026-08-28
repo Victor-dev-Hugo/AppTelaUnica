@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1ª Lei de Ohm (V = R x I)"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Preencha exatamente DOIS campos e deixe o terceiro em branco."
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp" />
+
+    <EditText
+        android:id="@+id/editTextTensao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tensão (V) em Volts"
+        android:inputType="numberSigned|numberDecimal" />
+
+    <EditText
+        android:id="@+id/editTextResistencia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Resistência (R) em Ohms"
+        android:inputType="numberSigned|numberDecimal"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/editTextCorrente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Corrente (I) em Amperes"
+        android:inputType="numberSigned|numberDecimal"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/buttonCalcular"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calcular"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/textViewResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>
